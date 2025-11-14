@@ -1,0 +1,13 @@
+[
+  {
+    "order_id": "ord1",
+    "user_id": "u1",
+    "amount_eur": 1500,
+    "product": "Vestimi Mirror (preorder)",
+    "status": "demo-created",
+    "created_at": "2025-11-05T10:00:00Z",
+    "shipping_address": "Via Giuseppe Verdi 8 bis, Torino, Piemonte",
+    "customer_name": "Luca Rossi",
+    "customer_email": "luca.rossi@example.com"
+  }
+]

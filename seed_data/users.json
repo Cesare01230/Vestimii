@@ -1,0 +1,24 @@
+[
+  {
+    "id": "u1",
+    "name": "Luca Rossi",
+    "email": "luca.rossi@example.com",
+    "timezone": "Europe/Rome",
+    "is_demo": true,
+    "preferences": {
+      "style": "casual-smart",
+      "favorite_colors": ["blu", "grigio", "bianco"]
+    }
+  },
+  {
+    "id": "u2",
+    "name": "Maria Bianchi",
+    "email": "maria.bianchi@example.com",
+    "timezone": "Europe/Rome",
+    "is_demo": true,
+    "preferences": {
+      "style": "elegant",
+      "favorite_colors": ["nero", "rosso", "beige"]
+    }
+  }
+]

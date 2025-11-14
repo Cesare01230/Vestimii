@@ -1,0 +1,82 @@
+[
+  {
+    "id": "w1",
+    "user_id": "u1",
+    "name": "Cappotto Grigio",
+    "category": "outerwear",
+    "color": "grigio",
+    "material": "lana",
+    "brand": "Zara",
+    "image_url": "/images/cappotto_grigio.jpg"
+  },
+  {
+    "id": "w2",
+    "user_id": "u1",
+    "name": "Jeans Slim Blu",
+    "category": "bottom",
+    "color": "blu",
+    "material": "denim",
+    "brand": "Levi's",
+    "image_url": "/images/jeans_blu.jpg"
+  },
+  {
+    "id": "w3",
+    "user_id": "u1",
+    "name": "T-shirt Bianca",
+    "category": "top",
+    "color": "bianco",
+    "material": "cotone",
+    "brand": "H&M",
+    "image_url": "/images/tshirt_bianca.jpg"
+  },
+  {
+    "id": "w4",
+    "user_id": "u1",
+    "name": "Camicia Azzurra",
+    "category": "top",
+    "color": "azzurro",
+    "material": "cotone",
+    "brand": "Uniqlo",
+    "image_url": "/images/camicia_azzurra.jpg"
+  },
+  {
+    "id": "w5",
+    "user_id": "u1",
+    "name": "Giacca Nera",
+    "category": "outerwear",
+    "color": "nero",
+    "material": "pelle",
+    "brand": "Diesel",
+    "image_url": "/images/giacca_nera.jpg"
+  },
+  {
+    "id": "w6",
+    "user_id": "u1",
+    "name": "Pantaloni Chino Beige",
+    "category": "bottom",
+    "color": "beige",
+    "material": "cotone",
+    "brand": "Massimo Dutti",
+    "image_url": "/images/chino_beige.jpg"
+  },
+  {
+    "id": "w7",
+    "user_id": "u1",
+    "name": "Sneakers Bianche",
+    "category": "shoes",
+    "color": "bianco",
+    "material": "pelle sintetica",
+    "brand": "Nike",
+    "image_url": "/images/sneakers_bianche.jpg"
+  },
+  {
+    "id": "w8",
+    "user_id": "u1",
+    "name": "Maglione Blu Navy",
+    "category": "top",
+    "color": "blu navy",
+    "material": "lana merino",
+    "brand": "COS",
+    "image_url": "/images/maglione_navy.jpg"
+  }
+]
