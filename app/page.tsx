@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Clock, Users, TrendingUp, Sparkles, Calendar, ShoppingBag } from "lucide-react"
 
+
 export default function HomePage() {
   return (
     <div className="min-h-screen">
@@ -20,8 +21,8 @@ export default function HomePage() {
           personali.
         </p>
         <div
-          className="flex flex-col sm:flex-row gap-4 justify-center mb-12 animate-slide-in"
-          style={{ animationDelay: "0.2s" }}
+        className="flex flex-col sm:flex-row gap-4 justify-center mb-12 animate-slide-in"
+        style={{ animationDelay: "0.2s" }}
         >
           <Button asChild size="lg" className="text-lg hover:scale-105 transition-transform duration-300 hover-glow">
             <Link href="/demo">Prenota una demo</Link>
@@ -31,7 +32,7 @@ export default function HomePage() {
             size="lg"
             variant="outline"
             className="text-lg bg-transparent hover:scale-105 transition-transform duration-300 hover:bg-primary/10"
-          >
+         >
             <Link href="/preorder">Pre-order</Link>
           </Button>
         </div>
@@ -40,7 +41,7 @@ export default function HomePage() {
           style={{ animationDelay: "0.3s" }}
         >
           <Image
-            src="/images/hero-mirror.jpg"
+            src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxISEhUSExIVFhUVFRUVFRUWFRYXFRUVFRUWFhUVFRYYHSggGBolHRUVITEhJSkrLi4uFx8zODMtNygtLisBCgoKDg0NFQ8QFSsZFR0tLSsuKy0rKy0tLi0tLS0tNy0rKy0rKysrKysrLSs4Ky0tKzcrKzIrLTI3LSwrLTcuK//AABEIAKYBMAMBIgACEQEDEQH/xAAbAAACAwEBAQAAAAAAAAAAAAACAwEEBQAGB//EAEUQAAEDAQMHCAUKBgIDAQAAAAEAAgMRBCExBRJBUWFxsQYiMnKBkaHBEzNC0fAHFSNSdIKys8LDFENzkqLhYvElU4Mk/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAECA//EAB0RAQEBAQACAwEAAAAAAAAAAAABEQISIQMxURP/2gAMAwEAAhEDEQA/...TRUNCATED..."
             alt="VESTIMI Smart Mirror"
             width={1200}
             height={675}
